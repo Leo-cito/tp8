@@ -1,0 +1,33 @@
+
+/*identificador css*/
+#titulo_principal{
+    color: pink;
+    text-align: center;
+    margin: 15px;
+}
+h2{
+    color: blue;
+}
+p{
+    color: skyblue;
+}
+/*clase de css*/
+.tarjeta{
+    border: 10px solid purple;
+    background-color: aliceblue;
+    text-align: center;
+    margin: 15px 100px;
+    padding: 15px;
+}
+.titulo-uno{
+    color: bisque;
+}
+.titulo-dos{
+    color: red;
+    text-align: center;
+}
+.marco{
+    width: 100%;
+    height: 200px;
+    border: none solid red;
+}
